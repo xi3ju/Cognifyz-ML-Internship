@@ -58,7 +58,7 @@ Python · pandas · scikit-learn · matplotlib · Jupyter Notebook
 ## 🚀 Run it
 
 ```
-git clone https://github.com/viju03-tech/Cognifyz-ML-Internship.git
+git clone https://github.com/xi3ju/Cognifyz-ML-Internship.git
 cd Cognifyz-ML-Internship
 pip install pandas scikit-learn matplotlib jupyter
 jupyter notebook
@@ -70,4 +70,4 @@ Then open any `Task_*.ipynb` and run all cells.
 
 ## 👩‍💻 Author
 
-**Viju B** — B.E. CSE, Sathyabama Institute of Science and Technology · [GitHub](https://github.com/viju03-tech) · [LinkedIn](https://www.linkedin.com/in/viju-b-4499823b4)
+**Viju B** — B.E. CSE, Sathyabama Institute of Science and Technology · [GitHub](https://github.com/xi3ju) · [LinkedIn](https://www.linkedin.com/in/viju-b-4499823b4)
