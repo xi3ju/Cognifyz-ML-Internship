@@ -1,16 +1,21 @@
-# 📊 Cognifyz ML Internship
+<div align="center">
 
-Machine learning tasks completed during my internship at **Cognifyz Technologies**, on a real restaurant dataset (Zomato-style: ratings, cuisines, locations, votes).
+<img src="assets/banner.png" width="100%" alt="Cognifyz — Machine Learning Internship"/>
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.7-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
+**Machine learning tasks completed during my internship at Cognifyz Technologies, on a real restaurant dataset (Zomato-style: ratings, cuisines, locations, votes).**
+
+</div>
+
+---
+
 ## 📈 Results
 
 ![Results](assets/results.png)
-
 
 ### Task 1 — Restaurant Ratings Prediction (regression)
 
@@ -60,6 +65,8 @@ jupyter notebook
 ```
 
 Then open any `Task_*.ipynb` and run all cells.
+
+---
 
 ## 👩‍💻 Author
 
