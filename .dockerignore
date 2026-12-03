@@ -1,0 +1,9 @@
+.git
+.github
+data/cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/

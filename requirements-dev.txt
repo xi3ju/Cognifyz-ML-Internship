@@ -1,0 +1,8 @@
+# Cognifyz ML Internship — dev/test dependencies (pinned).
+# Install with: pip install -r requirements-dev.txt
+# Needed for CI (pytest + notebook execution) and local Jupyter use.
+pytest==9.2.0
+nbconvert==7.17.2
+nbformat==5.11.1
+notebook==7.6.5
+ipykernel==7.4.0

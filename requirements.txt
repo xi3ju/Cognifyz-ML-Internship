@@ -1,0 +1,9 @@
+# Cognifyz ML Internship — runtime dependencies (pinned, TRACEN Topic 7).
+# Install with: pip install -r requirements.txt
+# Versions match the SecureNet freeze (same stack) so both repos reproduce.
+pandas==2.2.3
+numpy==1.26.4
+matplotlib==3.7.2
+scikit-learn==1.7.2
+scipy==1.15.3
+joblib==1.5.2
