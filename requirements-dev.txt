@@ -6,3 +6,9 @@ nbconvert==7.17.2
 nbformat==5.11.1
 notebook==7.6.5
 ipykernel==7.4.0
+# Pinned below 9 on purpose: matplotlib 3.7.2 needs IPython's `backend2gui`
+# helper when a notebook draws a chart, and IPython 9 removed it — the CI
+# notebook job failed on first run with
+# "ImportError: cannot import name 'backend2gui' from 'IPython.core.pylabtools'".
+# ipykernel 7.4.0 accepts any IPython >= 7.23.1, so 8.26.0 fits.
+ipython==8.26.0
