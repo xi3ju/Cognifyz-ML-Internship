@@ -106,3 +106,10 @@ Then open `Task_1_Restaurant_Ratings.ipynb` and run all cells, in order. The not
 Task 3 classifies a restaurant's primary cuisine. It uses the same `Dataset.csv` and the same setup as Task 1 — clone the repo, install the packages and start Jupyter as described in "How to run Task 1" above.
 
 Then open `Task_3_Cuisine_Classification.ipynb` and run all cells, in order. The notebook trains Logistic Regression and Random Forest to predict the primary cuisine across 9 cuisines and compares them on accuracy and F1 — Random Forest is the best of the two, at 49.2% accuracy. North Indian is the best-predicted class (F1 0.65), and it is also the most common cuisine in the data.
+
+
+## How to run Task 4
+
+Task 4 is an exploratory location analysis — there is no model to train. It uses the same `Dataset.csv` and the same setup as Task 1 — clone the repo, install the packages and start Jupyter as described in "How to run Task 1" above.
+
+Then open `Task_4_Location_Analysis.ipynb` and run all cells, in order. The notebook maps restaurants by latitude and longitude, ranks cities by restaurant count and by average rating (only cities with at least 20 restaurants are ranked, so tiny samples do not top the list), and finds the most common primary cuisine in each of the top 5 cities.
