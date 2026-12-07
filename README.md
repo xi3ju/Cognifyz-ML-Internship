@@ -76,3 +76,12 @@ Then open any `Task_*.ipynb` and run all cells.
 ## 👩‍💻 Author
 
 **Viju B** — B.E. CSE, Sathyabama Institute of Science and Technology · [GitHub](https://github.com/xi3ju) · [LinkedIn](https://www.linkedin.com/in/viju-b-4499823b4)
+
+
+## What each task does
+
+- **Task 1 — Restaurant Ratings Prediction (`Task_1_Restaurant_Ratings.ipynb`):** a regression task. It predicts a restaurant's aggregate rating and compares Linear Regression, Decision Tree and Random Forest. Random Forest performs best, with R² 0.63.
+- **Task 3 — Cuisine Classification (`Task_3_Cuisine_Classification.ipynb`):** a classification task. It predicts a restaurant's primary cuisine from its features, comparing Logistic Regression and Random Forest across 9 cuisines. Random Forest performs best, at 49.2% accuracy.
+- **Task 4 — Location Analysis (`Task_4_Location_Analysis.ipynb`):** an exploratory analysis, not a predictive model. It maps restaurants by latitude and longitude, ranks cities by restaurant count and by average rating, and finds the most common primary cuisine in each of the top 5 cities.
+
+All three tasks use the same `Dataset.csv`.
