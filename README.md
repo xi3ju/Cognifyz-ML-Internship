@@ -113,3 +113,14 @@ Then open `Task_3_Cuisine_Classification.ipynb` and run all cells, in order. The
 Task 4 is an exploratory location analysis — there is no model to train. It uses the same `Dataset.csv` and the same setup as Task 1 — clone the repo, install the packages and start Jupyter as described in "How to run Task 1" above.
 
 Then open `Task_4_Location_Analysis.ipynb` and run all cells, in order. The notebook maps restaurants by latitude and longitude, ranks cities by restaurant count and by average rating (only cities with at least 20 restaurants are ranked, so tiny samples do not top the list), and finds the most common primary cuisine in each of the top 5 cities.
+
+
+## What the outputs look like
+
+Running a notebook shows its results inline, in the notebook itself:
+
+- **Task 1:** a model-comparison table with RMSE and R² for Linear Regression, Decision Tree and Random Forest. Random Forest comes out on top, with RMSE 0.34 and R² 0.63.
+- **Task 3:** a model-comparison table with accuracy and F1 for Logistic Regression and Random Forest (Random Forest: 49.2% accuracy, F1 0.42), plus per-cuisine scores — North Indian is the best-predicted cuisine (F1 0.65), while rare cuisines such as Chinese (F1 0.07) are much harder.
+- **Task 4:** a latitude/longitude scatter plot mapping every restaurant with valid coordinates, city rankings by restaurant count and by average rating, and the most common primary cuisine in each of the top 5 cities.
+
+The headline numbers from all three tasks are also summarised in the Results section at the top of this README.
