@@ -42,6 +42,11 @@ Best class: **North Indian (F1 0.65)** — the most common cuisine in the data (
 - 🏙️ Ranked cities by restaurant count and by average rating (minimum 20 restaurants per city, so tiny samples don't skew the ranking)
 - 🍜 Found the most common primary cuisine in each of the top 5 cities
 
+## 📊 Dataset
+
+- `Dataset.csv` — the restaurant data used across all three tasks.
+- Real Zomato-style data: ratings, cuisines, locations and votes.
+
 ## 📁 Tasks
 
 | Notebook | What it does |
@@ -68,6 +73,6 @@ Then open any `Task_*.ipynb` and run all cells.
 
 ---
 
-## 👩‍💻 Author
+## 👩💻 Author
 
 **Viju B** — B.E. CSE, Sathyabama Institute of Science and Technology · [GitHub](https://github.com/xi3ju) · [LinkedIn](https://www.linkedin.com/in/viju-b-4499823b4)
