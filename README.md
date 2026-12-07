@@ -99,3 +99,10 @@ jupyter notebook
 ```
 
 Then open `Task_1_Restaurant_Ratings.ipynb` and run all cells, in order. The notebook trains Linear Regression, Decision Tree and Random Forest and compares them on RMSE and R² — Random Forest is the best of the three, with R² 0.63.
+
+
+## How to run Task 3
+
+Task 3 classifies a restaurant's primary cuisine. It uses the same `Dataset.csv` and the same setup as Task 1 — clone the repo, install the packages and start Jupyter as described in "How to run Task 1" above.
+
+Then open `Task_3_Cuisine_Classification.ipynb` and run all cells, in order. The notebook trains Logistic Regression and Random Forest to predict the primary cuisine across 9 cuisines and compares them on accuracy and F1 — Random Forest is the best of the two, at 49.2% accuracy. North Indian is the best-predicted class (F1 0.65), and it is also the most common cuisine in the data.
