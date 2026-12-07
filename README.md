@@ -73,6 +73,6 @@ Then open any `Task_*.ipynb` and run all cells.
 
 ---
 
-## 👩💻 Author
+## 👩‍💻 Author
 
 **Viju B** — B.E. CSE, Sathyabama Institute of Science and Technology · [GitHub](https://github.com/xi3ju) · [LinkedIn](https://www.linkedin.com/in/viju-b-4499823b4)
