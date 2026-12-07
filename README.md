@@ -85,3 +85,17 @@ Then open any `Task_*.ipynb` and run all cells.
 - **Task 4 — Location Analysis (`Task_4_Location_Analysis.ipynb`):** an exploratory analysis, not a predictive model. It maps restaurants by latitude and longitude, ranks cities by restaurant count and by average rating, and finds the most common primary cuisine in each of the top 5 cities.
 
 All three tasks use the same `Dataset.csv`.
+
+
+## How to run Task 1
+
+Task 1 predicts restaurant ratings. It uses `Dataset.csv` in the same folder as the notebook, so no extra download is needed.
+
+```
+git clone https://github.com/xi3ju/Cognifyz-ML-Internship.git
+cd Cognifyz-ML-Internship
+pip install pandas scikit-learn matplotlib jupyter
+jupyter notebook
+```
+
+Then open `Task_1_Restaurant_Ratings.ipynb` and run all cells, in order. The notebook trains Linear Regression, Decision Tree and Random Forest and compares them on RMSE and R² — Random Forest is the best of the three, with R² 0.63.
